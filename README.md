@@ -10,6 +10,11 @@ clone the project, cd into it, `cargo build`, cd to the executable, and append a
 
 because who needs parameter names or whatever
 
+## limitations
+this hunk of junk won't count multi-line comments as being comments, they'll show up as code lines instead
+
+on the plus side it does give you an overview on all your `-- TODO:`'s. at least, as long as they're typed exactly as `TODO:`. sorry to all the `:` haters
+
 ## license
 i got no clue man just have it, it's under the [Unlicense](https://unlicense.org/) thing, here:
 
