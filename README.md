@@ -1,11 +1,9 @@
 # luau_lines_summary
----
 (poorly) counts how many lines of Luau code a folder or file contains
 
 this is my first project in Rust outside of tutorials and the guidebook, I would absolutely not encourage anyone to use this, this is more for safe-keeping
 
 ## building
----
 clone the project, cd into it, `cargo build`, cd to the executable, and append a file or directory path after the executable name, so for me at least;
 
 `luau_summary C:\path\to\stuff\to\count`
@@ -13,7 +11,6 @@ clone the project, cd into it, `cargo build`, cd to the executable, and append a
 because who needs parameter names or whatever
 
 ## license
----
 i got no clue man just have it, it's under the [Unlicense](https://unlicense.org/) thing, here:
 
 This is free and unencumbered software released into the public domain.
